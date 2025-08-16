@@ -1,0 +1,107 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Tablet",
+      "quantity": 8,
+      "categoryId": 1,
+      "image": "/assets/Tablet.jpeg"
+    },
+    {
+      "id": "2",
+      "name": "Mouse",
+      "quantity": 3,
+      "categoryId": 2,
+      "image": "/assets/Mouse.jpeg"
+    },
+    {
+      "id": "3",
+      "name": "Keyboard",
+      "quantity": 7,
+      "categoryId": 2,
+      "image": "/assets/Keyboard.jpeg"
+    },
+    {
+      "id": "4",
+      "name": "Monitor",
+      "quantity": 4,
+      "categoryId": 1,
+      "image": "/assets/Monitor.webp"
+    },
+    {
+      "id": "5",
+      "name": "Printer",
+      "quantity": 2,
+      "categoryId": 3,
+      "image": "/assets/Printer.jpeg"
+    },
+    {
+      "id": "6",
+      "name": "Desk Chair",
+      "quantity": 6,
+      "categoryId": 4,
+      "image": "/assets/DeskChair.jpeg"
+    },
+    {
+      "name": "Office Desks",
+      "quantity": 5,
+      "categoryId": 4,
+      "image": "/assets/OfficeDesk.jpeg",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "name": "Smartphone",
+      "quantity": 12,
+      "categoryId": 1,
+      "image": "/assets/SmartPhone.jpeg"
+    },
+    {
+      "id": "9",
+      "name": "Laptop",
+      "quantity": 10,
+      "categoryId": 1,
+      "image": "/assets/Laptop.jpeg"
+    },
+    {
+      "id": "10",
+      "name": "External Hard Drive",
+      "quantity": 15,
+      "categoryId": 2,
+      "image": "/assets/HardDrive.jpeg"
+    },
+    {
+      "id": "00d4",
+      "name": "Headphones",
+      "quantity": 4,
+      "categoryId": "5",
+      "image": "/assets/img.jpeg"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Electronics",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Computer Accessories"
+    },
+    {
+      "id": "3",
+      "name": "Office Equipment"
+    },
+    {
+      "id": "4",
+      "name": "Furniture"
+    },
+    {
+      "id": "5",
+      "name": "Audio & Wearables"
+    },
+    {
+      "id": "6",
+      "name": "Photography"
+    }
+  ]
+}
